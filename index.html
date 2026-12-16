@@ -1012,12 +1012,14 @@ function underRadarPanel(b){
   ${u.length?u.map(x=>`<div class="item"><div class="hlrow"><span class="hl">${esc(x.headline)}</span>${hlBtn(x.headline,{url:x.url,source:x.source,category:"Under the radar",date:b.date})}</div><p class="prose">${pl(x.summary||"")}</p>${x.whyUndercovered?`<p class="assess prose">Why it's under the radar: ${esc(x.whyUndercovered)}</p>`:""}<div class="src">${x.coverage?esc(x.coverage)+" · ":""}${x.source?link(x.source,x.url):""}${x.grade?` [${esc(x.grade)}]`:""}${x.storyId?` · <a href="#story-${esc(x.storyId)}">story file</a>`:""}</div></div>`).join(""):`<p class="quietnote">${esc(pre?"This section starts with the November 7 edition. Editions built before it was added do not have it.":(b.underRadarNote||"Nothing under the radar was located this cycle."))}</p>`}</section>`;
 }
 function conspiracyPanel(b){
+  if(b.hideConspiracies) return "";
   const c=arr(b.conspiracies);
   return `<section class="panel stack"><div class="row" style="justify-content:space-between"><h2>Conspiracy Watch</h2><a class="more mono small" href="#narratives">All narratives</a></div>
   <p class="small muted prose">New and resurging theories: what is being claimed, where it came from, why it resonates, the case believers make, the evidence that cuts against it, and what is still unknown. No verdicts; you weigh it.</p>
   ${c.length?`<div class="gridw">${c.map(x=>conspCard(x,b.date,b._id)).join("")}</div>`:`<p class="quietnote">${esc(b.conspiraciesNote||"No new conspiracy narratives of note located this cycle.")}</p>`}</section>`;
 }
 function discoursePanel(b){
+  if(b.hideDiscourse) return "";
   const d=b.discourse||{}; const n=arr(d.narratives), t=arr(d.talkingPoints);
   if(!d.summary&&!n.length&&!t.length) return `<section class="panel stack"><h2>Online Discourse and Amplification Watch</h2><p class="quietnote">No discourse analysis this edition.</p></section>`;
   return `<section class="panel stack"><h2>Online Discourse and Amplification Watch</h2>
