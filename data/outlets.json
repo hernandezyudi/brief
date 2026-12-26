@@ -1,0 +1,2356 @@
+{
+ "updated": "2026-12-26",
+ "note": "One reliability letter per outlet, used for every Brief grade. Letters reflect each outlet's track record on the kind of information Brief uses it for. Hosts and aggregators carry no letter; the grade goes to the outlet whose reporting they carry.",
+ "hostPattern": "^$",
+ "outlets": [
+  {
+   "name": "US court records",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^(CourtListener|Supreme Court|.*court order|Earthjustice (emergency )?motion|EPA docket)"
+  },
+  {
+   "name": "EPA",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^(EPA|US EPA)( Region 7)?\\b"
+  },
+  {
+   "name": "Iowa HHS",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Iowa HHS"
+  },
+  {
+   "name": "Iowa DNR",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Iowa DNR"
+  },
+  {
+   "name": "Illinois Department of Public Health",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Illinois Department of Public Health"
+  },
+  {
+   "name": "CDC",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^(US )?CDC\\b|^Centers for Disease"
+  },
+  {
+   "name": "ECDC",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^(ECDC|European Centre for Disease)"
+  },
+  {
+   "name": "UK Health Security Agency",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^UK Health Security Agency"
+  },
+  {
+   "name": "Santé publique France",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Santé publique France"
+  },
+  {
+   "name": "Federal Reserve",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Federal Reserve"
+  },
+  {
+   "name": "OFAC and Treasury records",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^(OFAC|Treasury archive|Treasury press release)"
+  },
+  {
+   "name": "SEC filings",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "filing with the SEC"
+  },
+  {
+   "name": "US Government Accountability Office",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^US Government Accountability Office|^GAO\\b"
+  },
+  {
+   "name": "US Department of Justice",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^(US Department of Justice|DOJ)\\b"
+  },
+  {
+   "name": "Electoral Commission of New Zealand",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Electoral Commission"
+  },
+  {
+   "name": "Cuba's Official Gazette",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Gaceta Oficial"
+  },
+  {
+   "name": "Council of the EU",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Council of the EU"
+  },
+  {
+   "name": "French Treasury (DG Trésor)",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^French Treasury"
+  },
+  {
+   "name": "Complexity Science Hub Vienna",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Complexity Science Hub"
+  },
+  {
+   "name": "AAA fuel price data",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^AAA$"
+  },
+  {
+   "name": "Congressional records",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^(Congress\\.gov|House Clerk|Senate roll call)"
+  },
+  {
+   "name": "Peer reviewed study",
+   "letter": "A",
+   "type": "Peer reviewed study",
+   "match": "et al\\."
+  },
+  {
+   "name": "White House",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^White House"
+  },
+  {
+   "name": "US State Department",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^State Department"
+  },
+  {
+   "name": "PRC Ministry of Foreign Affairs",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^(PRC|China) (Ministry of Foreign Affairs|MFA)"
+  },
+  {
+   "name": "Prime Minister's Office of Japan",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^Prime Minister's Office of Japan"
+  },
+  {
+   "name": "Africa CDC",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^Africa CDC"
+  },
+  {
+   "name": "Taiwan Ministry of National Defense",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^(ROC MND|Taiwan Security Monitor)"
+  },
+  {
+   "name": "Kremlin",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^Kremlin"
+  },
+  {
+   "name": "Associated Press",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^(AP|Associated Press)\\b"
+  },
+  {
+   "name": "Reuters",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^Reuters\\b"
+  },
+  {
+   "name": "AFP",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^AFP\\b"
+  },
+  {
+   "name": "EFE",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^EFE\\b"
+  },
+  {
+   "name": "Bloomberg",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^Bloomberg\\b"
+  },
+  {
+   "name": "Focus Taiwan (CNA)",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^Focus Taiwan"
+  },
+  {
+   "name": "Yonhap",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^Yonhap"
+  },
+  {
+   "name": "Kyodo",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^Kyodo"
+  },
+  {
+   "name": "Jiji Press",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^Jiji"
+  },
+  {
+   "name": "News Service of Florida",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^News Service of Florida"
+  },
+  {
+   "name": "Wire roundups (several wires)",
+   "letter": "B",
+   "type": "Wire",
+   "match": "^Wire (roundups|market reports)|^NBC and Fox counts|^DOJ releases via wire"
+  },
+  {
+   "name": "Anadolu",
+   "letter": "C",
+   "type": "State media",
+   "match": "^Anadolu"
+  },
+  {
+   "name": "Bernama",
+   "letter": "C",
+   "type": "State media",
+   "match": "^Bernama"
+  },
+  {
+   "name": "The New York Times",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?New York Times"
+  },
+  {
+   "name": "The Wall Street Journal",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?Wall Street Journal|^WSJ\\b"
+  },
+  {
+   "name": "The Washington Post",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?Washington Post"
+  },
+  {
+   "name": "NPR",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^NPR\\b"
+  },
+  {
+   "name": "PBS",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^PBS\\b"
+  },
+  {
+   "name": "ABC News",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^ABC News"
+  },
+  {
+   "name": "CBS News",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^CBS (News|Chicago)"
+  },
+  {
+   "name": "NBC News",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^NBC (News|DFW)"
+  },
+  {
+   "name": "CNN",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^CNN\\b"
+  },
+  {
+   "name": "Fox News",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Fox (News|Business)"
+  },
+  {
+   "name": "Politico",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Politico"
+  },
+  {
+   "name": "Axios",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Axios"
+  },
+  {
+   "name": "The Hill",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?Hill\\b"
+  },
+  {
+   "name": "Newsweek",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Newsweek"
+  },
+  {
+   "name": "Financial Times",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Financial Times|^FT\\b"
+  },
+  {
+   "name": "The Economist",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?Economist"
+  },
+  {
+   "name": "The Atlantic",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?Atlantic"
+  },
+  {
+   "name": "Scripps News",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Scripps"
+  },
+  {
+   "name": "The National News Desk (Sinclair)",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?National News Desk"
+  },
+  {
+   "name": "Des Moines Register",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Des Moines Register"
+  },
+  {
+   "name": "Military Times",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Military Times"
+  },
+  {
+   "name": "Stars and Stripes",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Stars and Stripes"
+  },
+  {
+   "name": "BBC",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^BBC\\b"
+  },
+  {
+   "name": "The Guardian",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?Guardian"
+  },
+  {
+   "name": "CBC",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^CBC\\b"
+  },
+  {
+   "name": "ABC (Australia)",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^ABC \\(Australia\\)"
+  },
+  {
+   "name": "Times of Israel",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Times of Israel"
+  },
+  {
+   "name": "Haaretz",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Haaretz"
+  },
+  {
+   "name": "Jerusalem Post",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Jerusalem Post"
+  },
+  {
+   "name": "Ynet",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Ynet"
+  },
+  {
+   "name": "Korea Herald",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Korea Herald"
+  },
+  {
+   "name": "Korea Times",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Korea Times"
+  },
+  {
+   "name": "Kyunghyang Shinmun",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Kyunghyang"
+  },
+  {
+   "name": "Dawn",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Dawn\\b"
+  },
+  {
+   "name": "Correio da Manhã",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Correio da Manh"
+  },
+  {
+   "name": "Folha de S.Paulo",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Folha de S"
+  },
+  {
+   "name": "BusinessDay (South Africa)",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^BusinessDay"
+  },
+  {
+   "name": "BusinessTech",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^BusinessTech"
+  },
+  {
+   "name": "Newsquawk",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Newsquawk"
+  },
+  {
+   "name": "Al Jazeera",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Al Jazeera"
+  },
+  {
+   "name": "Al-Monitor",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Al-Monitor"
+  },
+  {
+   "name": "Asharq Al-Awsat",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Asharq"
+  },
+  {
+   "name": "The National (UAE)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(The )?National$"
+  },
+  {
+   "name": "Gulf News",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Gulf News"
+  },
+  {
+   "name": "Kuwait Times",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Kuwait Times"
+  },
+  {
+   "name": "Euronews",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Euronews"
+  },
+  {
+   "name": "EUobserver",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^EUobserver"
+  },
+  {
+   "name": "Notes from Poland",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Notes from Poland"
+  },
+  {
+   "name": "To Vima",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^To Vima"
+  },
+  {
+   "name": "L'Espresso",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^L'Espresso"
+  },
+  {
+   "name": "Ara",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Ara\\b"
+  },
+  {
+   "name": "Brussels Signal",
+   "letter": "B",
+   "type": "Partisan right",
+   "match": "^Brussels Signal"
+  },
+  {
+   "name": "SCMP",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(SCMP|South China Morning Post)"
+  },
+  {
+   "name": "The Standard (Hong Kong)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(The )?Standard"
+  },
+  {
+   "name": "Taipei Times",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Taipei Times"
+  },
+  {
+   "name": "Taiwan News",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Taiwan News"
+  },
+  {
+   "name": "The Star (Malaysia)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(The )?Star\\b"
+  },
+  {
+   "name": "The Jakarta Post",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(The )?Jakarta Post"
+  },
+  {
+   "name": "Philippine Daily Inquirer",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Philippine Daily Inquirer"
+  },
+  {
+   "name": "GMA News",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^GMA"
+  },
+  {
+   "name": "Malay Mail",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Malay Mail"
+  },
+  {
+   "name": "The Vibes",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(The )?Vibes"
+  },
+  {
+   "name": "RNZ",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^RNZ"
+  },
+  {
+   "name": "1News",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^1News"
+  },
+  {
+   "name": "The Spinoff",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(The )?Spinoff"
+  },
+  {
+   "name": "The Daily Star (Bangladesh)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(The )?Daily Star"
+  },
+  {
+   "name": "bdnews24.com",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^bdnews24"
+  },
+  {
+   "name": "DT Next",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^DT Next"
+  },
+  {
+   "name": "Scroll",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Scroll"
+  },
+  {
+   "name": "The Wire (India)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(The )?Wire\\b"
+  },
+  {
+   "name": "The Week (India)",
+   "letter": "C",
+   "type": "Foreign press",
+   "match": "^(The )?Week\\b"
+  },
+  {
+   "name": "Open magazine (India)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Open magazine"
+  },
+  {
+   "name": "Infobae",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Infobae"
+  },
+  {
+   "name": "El Observador (Uruguay)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^El Observador"
+  },
+  {
+   "name": "MercoPress",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^MercoPress"
+  },
+  {
+   "name": "NTN24",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^NTN24"
+  },
+  {
+   "name": "Bloomberg Línea",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Bloomberg L[ií]nea"
+  },
+  {
+   "name": "eju.tv",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^eju\\.tv"
+  },
+  {
+   "name": "Jornal do Comércio",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Jornal do Com"
+  },
+  {
+   "name": "O Liberal",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^O Liberal"
+  },
+  {
+   "name": "Folha de Pernambuco",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Folha de Pernambuco"
+  },
+  {
+   "name": "Times Brasil",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Times Brasil"
+  },
+  {
+   "name": "Hoy (Paraguay)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Hoy \\("
+  },
+  {
+   "name": "Última Hora",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Última Hora"
+  },
+  {
+   "name": "El Nuevo Herald",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "el Nuevo Herald"
+  },
+  {
+   "name": "La Prensa (Honduras)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^La Prensa"
+  },
+  {
+   "name": "RPP (Peru)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^RPP"
+  },
+  {
+   "name": "Jamaica Observer",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Jamaica Observer"
+  },
+  {
+   "name": "SDP Noticias",
+   "letter": "C",
+   "type": "Foreign press",
+   "match": "^SDP Noticias"
+  },
+  {
+   "name": "BP Money",
+   "letter": "C",
+   "type": "Foreign press",
+   "match": "^BP Money"
+  },
+  {
+   "name": "The Rio Times",
+   "letter": "C",
+   "type": "Foreign press",
+   "match": "^(The )?Rio Times"
+  },
+  {
+   "name": "Africanews",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Africanews"
+  },
+  {
+   "name": "Premium Times",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Premium Times"
+  },
+  {
+   "name": "Eyewitness News (South Africa)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Eyewitness News"
+  },
+  {
+   "name": "Arise News",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Arise News"
+  },
+  {
+   "name": "Sudan Tribune",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Sudan Tribune"
+  },
+  {
+   "name": "AllAfrica",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(AllAfrica|allAfrica)"
+  },
+  {
+   "name": "OkayAfrica",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^OkayAfrica"
+  },
+  {
+   "name": "Syria TV",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Syria TV"
+  },
+  {
+   "name": "Ultra Syria",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Ultra Syria"
+  },
+  {
+   "name": "bianet",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^bianet"
+  },
+  {
+   "name": "Vecernje Novosti",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Vecernje Novosti"
+  },
+  {
+   "name": "European Western Balkans",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^European Western Balkans"
+  },
+  {
+   "name": "Fakty (Ukraine)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Fakty"
+  },
+  {
+   "name": "Kyiv Independent",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Kyiv Independent"
+  },
+  {
+   "name": "Kyiv Post",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Kyiv Post"
+  },
+  {
+   "name": "Censor.net",
+   "letter": "C",
+   "type": "Foreign press",
+   "match": "^Censor\\.?net"
+  },
+  {
+   "name": "Iran International",
+   "letter": "C",
+   "type": "Foreign press",
+   "match": "^Iran International"
+  },
+  {
+   "name": "Afghanistan International",
+   "letter": "C",
+   "type": "Foreign press",
+   "match": "^Afghanistan International"
+  },
+  {
+   "name": "Amu TV",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Amu TV"
+  },
+  {
+   "name": "KabulNow",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^KabulNow"
+  },
+  {
+   "name": "Shafaq News",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Shafaq"
+  },
+  {
+   "name": "Middle East Eye",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Middle East Eye"
+  },
+  {
+   "name": "Middle East Monitor",
+   "letter": "C",
+   "type": "Partisan left",
+   "match": "^Middle East Monitor"
+  },
+  {
+   "name": "Siasat",
+   "letter": "C",
+   "type": "Foreign press",
+   "match": "^Siasat"
+  },
+  {
+   "name": "United24 (Ukrainian government)",
+   "letter": "C",
+   "type": "State media",
+   "match": "^United24"
+  },
+  {
+   "name": "Iranian state media",
+   "letter": "C",
+   "type": "State media",
+   "match": "^Iranian state media"
+  },
+  {
+   "name": "TASS",
+   "letter": "C",
+   "type": "State media",
+   "match": "^TASS"
+  },
+  {
+   "name": "RIA Novosti",
+   "letter": "C",
+   "type": "State media",
+   "match": "^RIA"
+  },
+  {
+   "name": "RT",
+   "letter": "D",
+   "type": "State media",
+   "match": "^RT\\b"
+  },
+  {
+   "name": "Xinhua and People's Daily",
+   "letter": "C",
+   "type": "State media",
+   "match": "^(Xinhua|People's Daily)"
+  },
+  {
+   "name": "Global Times",
+   "letter": "D",
+   "type": "State media",
+   "match": "^Global Times"
+  },
+  {
+   "name": "IRNA",
+   "letter": "C",
+   "type": "State media",
+   "match": "^IRNA"
+  },
+  {
+   "name": "Tasnim, Fars and Mehr (Guards aligned)",
+   "letter": "D",
+   "type": "State media",
+   "match": "^(Tasnim|Fars|Mehr|SNN)"
+  },
+  {
+   "name": "Press TV",
+   "letter": "D",
+   "type": "State media",
+   "match": "^Press ?TV"
+  },
+  {
+   "name": "SANA",
+   "letter": "C",
+   "type": "State media",
+   "match": "^SANA\\b"
+  },
+  {
+   "name": "Al-Masirah (Houthi)",
+   "letter": "D",
+   "type": "State media",
+   "match": "^Al-Masirah|^News On Air"
+  },
+  {
+   "name": "teleSUR",
+   "letter": "D",
+   "type": "State media",
+   "match": "^teleSUR"
+  },
+  {
+   "name": "Granma and Cubadebate",
+   "letter": "C",
+   "type": "State media",
+   "match": "^(Granma|Cubadebate)"
+  },
+  {
+   "name": "Radio Free Asia (US funded)",
+   "letter": "B",
+   "type": "Public broadcaster (US funded)",
+   "match": "^Radio Free Asia"
+  },
+  {
+   "name": "RFE/RL (US funded)",
+   "letter": "B",
+   "type": "Public broadcaster (US funded)",
+   "match": "^RFE/RL"
+  },
+  {
+   "name": "Martí Noticias (US funded)",
+   "letter": "C",
+   "type": "State media",
+   "match": "^Mart[ií] Noticias"
+  },
+  {
+   "name": "Hawar News Agency (northeast Syria administration)",
+   "letter": "C",
+   "type": "State media",
+   "match": "^Hawar"
+  },
+  {
+   "name": "SUNA (Sudan)",
+   "letter": "C",
+   "type": "State media",
+   "match": "^SUNA"
+  },
+  {
+   "name": "Meduza",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Meduza"
+  },
+  {
+   "name": "Novaya Gazeta",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Novaya Gazeta"
+  },
+  {
+   "name": "The Insider",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^(The )?Insider"
+  },
+  {
+   "name": "iStories",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^iStories"
+  },
+  {
+   "name": "The Moscow Times",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^(The )?Moscow Times"
+  },
+  {
+   "name": "Holod",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Holod"
+  },
+  {
+   "name": "OC Media",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^OC Media"
+  },
+  {
+   "name": "JAMnews",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^JAMnews"
+  },
+  {
+   "name": "The Times of Central Asia",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^(The )?Times of Central Asia"
+  },
+  {
+   "name": "Radio Dabanga",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Radio Dabanga"
+  },
+  {
+   "name": "DVB (Democratic Voice of Burma)",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^DVB"
+  },
+  {
+   "name": "NK News",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^NK News"
+  },
+  {
+   "name": "Havana Times",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Havana Times"
+  },
+  {
+   "name": "elTOQUE",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^elTOQUE"
+  },
+  {
+   "name": "CiberCuba and CubaHeadlines",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^(CiberCuba|CubaHeadlines)"
+  },
+  {
+   "name": "ADN Cuba",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^ADN Cuba"
+  },
+  {
+   "name": "CubaNet",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^CubaNet"
+  },
+  {
+   "name": "Directorio Cubano",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Directorio Cubano"
+  },
+  {
+   "name": "Observatorio Cubano de Conflictos",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^Observatorio Cubano"
+  },
+  {
+   "name": "El Diario (Venezuela)",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^El Diario"
+  },
+  {
+   "name": "Animal Político",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^(Animal Pol[ií]tico|Grupo Animal)"
+  },
+  {
+   "name": "La Silla Vacía",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^La Silla Vac"
+  },
+  {
+   "name": "Mexico News Daily",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Mexico News Daily"
+  },
+  {
+   "name": "Demócrata",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Demócrata"
+  },
+  {
+   "name": "Mississippi Free Press",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Mississippi Free Press"
+  },
+  {
+   "name": "States Newsroom and Florida Phoenix",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^(States Newsroom|Florida Phoenix|Stateline|Alaska Beacon)"
+  },
+  {
+   "name": "Florida Trib",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Florida Trib"
+  },
+  {
+   "name": "Florida Realtors",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Florida Realtors"
+  },
+  {
+   "name": "The Record (Recorded Future News)",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^(The )?Record"
+  },
+  {
+   "name": "404 Media",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^404 Media"
+  },
+  {
+   "name": "Krebs on Security",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Krebs"
+  },
+  {
+   "name": "SecurityWeek",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^SecurityWeek"
+  },
+  {
+   "name": "Semafor",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Semafor"
+  },
+  {
+   "name": "TechCrunch",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^TechCrunch"
+  },
+  {
+   "name": "Breaking Defense",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Breaking Defense"
+  },
+  {
+   "name": "The Defense Post",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^(The )?Defense Post"
+  },
+  {
+   "name": "Task and Purpose",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Task and Purpose"
+  },
+  {
+   "name": "gCaptain",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^gCaptain"
+  },
+  {
+   "name": "AVweb",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^AVweb"
+  },
+  {
+   "name": "Washington Technology",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Washington Technology"
+  },
+  {
+   "name": "Climate Home News",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Climate Home"
+  },
+  {
+   "name": "Carbon Brief",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Carbon Brief"
+  },
+  {
+   "name": "Contagion Live",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Contagion Live"
+  },
+  {
+   "name": "Feedstuffs",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Feedstuffs"
+  },
+  {
+   "name": "Straight Arrow News",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Straight Arrow"
+  },
+  {
+   "name": "The Conversation",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^(The )?Conversation"
+  },
+  {
+   "name": "Just Security",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Just Security"
+  },
+  {
+   "name": "PolitiFact",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^PolitiFact"
+  },
+  {
+   "name": "Snopes",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Snopes"
+  },
+  {
+   "name": "NewsGuard",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^NewsGuard"
+  },
+  {
+   "name": "China Global South Project",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^China Global South"
+  },
+  {
+   "name": "Trading Economics",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Trading Economics"
+  },
+  {
+   "name": "Euractiv",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Euractiv"
+  },
+  {
+   "name": "IBTimes UK",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^IBTimes"
+  },
+  {
+   "name": "Latin Times",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Latin Times"
+  },
+  {
+   "name": "Men's Journal",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Men's Journal"
+  },
+  {
+   "name": "Nature World News",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Nature World News"
+  },
+  {
+   "name": "Food World News",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Food World News"
+  },
+  {
+   "name": "Travelers Today",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Travelers Today"
+  },
+  {
+   "name": "Environment+Energy Leader",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Environment\\+Energy"
+  },
+  {
+   "name": "ScienceDaily",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^ScienceDaily"
+  },
+  {
+   "name": "Futura Sciences",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Futura"
+  },
+  {
+   "name": "Political.org",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Political\\.org"
+  },
+  {
+   "name": "Mitrade",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Mitrade"
+  },
+  {
+   "name": "Cointelegraph",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Cointelegraph"
+  },
+  {
+   "name": "BullionVault",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^BullionVault"
+  },
+  {
+   "name": "The Globalist",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^(The )?Globalist"
+  },
+  {
+   "name": "CM Alliance",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^CM Alliance"
+  },
+  {
+   "name": "Let's Data Science and similar tech blogs",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^(Let's Data Science|Make Tech Easier|PPC Land)"
+  },
+  {
+   "name": "FinChannel",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^FinChannel"
+  },
+  {
+   "name": "Wikipedia",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Wikipedia"
+  },
+  {
+   "name": "IQAir",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^IQAir"
+  },
+  {
+   "name": "Gizmodo",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Gizmodo"
+  },
+  {
+   "name": "Your Local Epidemiologist",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Your Local Epidemiologist"
+  },
+  {
+   "name": "Substack newsletters (unrated)",
+   "letter": "F",
+   "type": "Independent",
+   "match": "Substack"
+  },
+  {
+   "name": "Institute for the Study of War and Critical Threats",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^(Institute for the Study of War|ISW|Critical Threats|AEI / ISW)"
+  },
+  {
+   "name": "Lowy Institute",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^Lowy"
+  },
+  {
+   "name": "War on the Rocks",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^War on the Rocks"
+  },
+  {
+   "name": "Lloyd's List Intelligence",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^Lloyd's List"
+  },
+  {
+   "name": "InSight Crime",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^InSight Crime"
+  },
+  {
+   "name": "Reporters Without Borders",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^Reporters Without Borders"
+  },
+  {
+   "name": "Committee to Protect Journalists",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^Committee to Protect Journalists"
+  },
+  {
+   "name": "Egyptian Initiative for Personal Rights",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^Egyptian Initiative"
+  },
+  {
+   "name": "Heinrich Böll Stiftung",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^Heinrich B"
+  },
+  {
+   "name": "UBS",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^UBS"
+  },
+  {
+   "name": "S&P Global and Benchmark",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^S&P Global"
+  },
+  {
+   "name": "United Against Nuclear Iran (advocacy)",
+   "letter": "C",
+   "type": "Researcher",
+   "match": "^UANI"
+  },
+  {
+   "name": "Youverify",
+   "letter": "C",
+   "type": "Researcher",
+   "match": "^Youverify"
+  },
+  {
+   "name": "FDD's Long War Journal",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "Long War Journal"
+  },
+  {
+   "name": "Iowa Environmental Council",
+   "letter": "B",
+   "type": "Advocacy group",
+   "match": "^Iowa Environmental Council"
+  },
+  {
+   "name": "Earthjustice explainer",
+   "letter": "B",
+   "type": "Advocacy group",
+   "match": "^Earthjustice( explainer)?$|^Earthjustice;"
+  },
+  {
+   "name": "WGCU",
+   "letter": "B",
+   "type": "Local",
+   "match": "^WGCU"
+  },
+  {
+   "name": "WLRN",
+   "letter": "B",
+   "type": "Local",
+   "match": "^WLRN"
+  },
+  {
+   "name": "Cape Coral Breeze",
+   "letter": "B",
+   "type": "Local",
+   "match": "^Cape Coral Breeze"
+  },
+  {
+   "name": "WWSB",
+   "letter": "B",
+   "type": "Local",
+   "match": "^WWSB"
+  },
+  {
+   "name": "Florida Trend",
+   "letter": "B",
+   "type": "Local",
+   "match": "^Florida Trend"
+  },
+  {
+   "name": "Shaw Local",
+   "letter": "B",
+   "type": "Local",
+   "match": "^Shaw Local"
+  },
+  {
+   "name": "KGAN CBS 2 Iowa",
+   "letter": "B",
+   "type": "Local",
+   "match": "^KGAN"
+  },
+  {
+   "name": "Iowa Public Radio",
+   "letter": "B",
+   "type": "Local",
+   "match": "^Iowa Public Radio"
+  },
+  {
+   "name": "KCCI",
+   "letter": "B",
+   "type": "Local",
+   "match": "^KCCI"
+  },
+  {
+   "name": "KWQC",
+   "letter": "B",
+   "type": "Local",
+   "match": "^KWQC"
+  },
+  {
+   "name": "KILJ radio",
+   "letter": "B",
+   "type": "Local",
+   "match": "^KILJ"
+  },
+  {
+   "name": "Axios Des Moines",
+   "letter": "B",
+   "type": "Local",
+   "match": "^Axios Des Moines"
+  },
+  {
+   "name": "WLOX",
+   "letter": "B",
+   "type": "Local",
+   "match": "^WLOX"
+  },
+  {
+   "name": "Atlanta News First",
+   "letter": "B",
+   "type": "Local",
+   "match": "^Atlanta News First"
+  },
+  {
+   "name": "WSB-TV",
+   "letter": "B",
+   "type": "Local",
+   "match": "^WSB-TV"
+  },
+  {
+   "name": "WRDW",
+   "letter": "B",
+   "type": "Local",
+   "match": "^WRDW"
+  },
+  {
+   "name": "KRDO",
+   "letter": "B",
+   "type": "Local",
+   "match": "^KRDO"
+  },
+  {
+   "name": "Alaska's News Source",
+   "letter": "B",
+   "type": "Local",
+   "match": "^Alaska's News Source"
+  },
+  {
+   "name": "The Intercept",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^(The )?Intercept"
+  },
+  {
+   "name": "Drop Site News",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^Drop Site"
+  },
+  {
+   "name": "The Lever",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^(The )?Lever"
+  },
+  {
+   "name": "Mother Jones",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^Mother Jones"
+  },
+  {
+   "name": "Media Matters",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^Media Matters"
+  },
+  {
+   "name": "The Daily Beast",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^(The )?Daily Beast"
+  },
+  {
+   "name": "Democracy Now!",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^Democracy Now"
+  },
+  {
+   "name": "AlterNet",
+   "letter": "C",
+   "type": "Partisan left",
+   "match": "^AlterNet"
+  },
+  {
+   "name": "Common Dreams",
+   "letter": "C",
+   "type": "Anti establishment left",
+   "match": "^Common Dreams"
+  },
+  {
+   "name": "Consortium News",
+   "letter": "C",
+   "type": "Anti establishment left",
+   "match": "^Consortium News",
+   "republisher": true
+  },
+  {
+   "name": "Antiwar.com",
+   "letter": "B",
+   "type": "Anti establishment left",
+   "match": "^Antiwar\\.com"
+  },
+  {
+   "name": "ScheerPost",
+   "letter": "C",
+   "type": "Anti establishment left",
+   "match": "^ScheerPost",
+   "republisher": true
+  },
+  {
+   "name": "The Grayzone",
+   "letter": "C",
+   "type": "Anti establishment left",
+   "match": "^(The )?Grayzone"
+  },
+  {
+   "name": "Moon of Alabama",
+   "letter": "D",
+   "type": "Anti establishment left",
+   "match": "^Moon of Alabama"
+  },
+  {
+   "name": "City Journal",
+   "letter": "B",
+   "type": "Partisan right",
+   "match": "^City Journal"
+  },
+  {
+   "name": "Reason",
+   "letter": "B",
+   "type": "Partisan right",
+   "match": "^Reason\\b"
+  },
+  {
+   "name": "The Free Press",
+   "letter": "B",
+   "type": "Partisan right",
+   "match": "^(The )?Free Press"
+  },
+  {
+   "name": "The American Conservative",
+   "letter": "B",
+   "type": "Partisan right",
+   "match": "^(The )?American Conservative"
+  },
+  {
+   "name": "National Review",
+   "letter": "B",
+   "type": "Partisan right",
+   "match": "^National Review"
+  },
+  {
+   "name": "Washington Examiner",
+   "letter": "C",
+   "type": "Partisan right",
+   "match": "^Washington Examiner"
+  },
+  {
+   "name": "The Federalist",
+   "letter": "C",
+   "type": "Partisan right",
+   "match": "^(The )?Federalist"
+  },
+  {
+   "name": "Washington Free Beacon",
+   "letter": "C",
+   "type": "Partisan right",
+   "match": "^Washington Free Beacon"
+  },
+  {
+   "name": "The Daily Wire",
+   "letter": "C",
+   "type": "Partisan right",
+   "match": "^(The )?Daily Wire"
+  },
+  {
+   "name": "The Epoch Times",
+   "letter": "C",
+   "type": "Partisan right",
+   "match": "^(The )?Epoch Times"
+  },
+  {
+   "name": "ZeroHedge",
+   "letter": "C",
+   "type": "Anti establishment right",
+   "match": "^ZeroHedge",
+   "republisher": true
+  },
+  {
+   "name": "The Tucker Carlson Network",
+   "letter": "C",
+   "type": "Anti establishment right",
+   "match": "^(The )?Tucker Carlson"
+  },
+  {
+   "name": "Judging Freedom",
+   "letter": "C",
+   "type": "Anti establishment right",
+   "match": "^Judging Freedom"
+  },
+  {
+   "name": "The Corbett Report",
+   "letter": "D",
+   "type": "Anti establishment right",
+   "match": "^(The )?Corbett Report"
+  },
+  {
+   "name": "Ron Paul Institute",
+   "letter": "D",
+   "type": "Anti establishment right",
+   "match": "^Ron Paul Institute"
+  },
+  {
+   "name": "The Defender",
+   "letter": "D",
+   "type": "Anti establishment right",
+   "match": "^(The )?Defender|^Ground News \\(The Defender\\)"
+  },
+  {
+   "name": "James Howard Kunstler",
+   "letter": "D",
+   "type": "Anti establishment right",
+   "match": "Kunstler"
+  },
+  {
+   "name": "NaturalNews",
+   "letter": "E",
+   "type": "Anti establishment right",
+   "match": "^Natural ?News"
+  },
+  {
+   "name": "Alex Jones and Infowars",
+   "letter": "E",
+   "type": "Anti establishment right",
+   "match": "^(Alex Jones|Infowars)"
+  },
+  {
+   "name": "The Gateway Pundit",
+   "letter": "E",
+   "type": "Anti establishment right",
+   "match": "^(The )?Gateway Pundit"
+  },
+  {
+   "name": "Yahoo News (own live coverage)",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Yahoo News live"
+  },
+  {
+   "name": "WRAL",
+   "letter": "B",
+   "type": "Local",
+   "match": "^WRAL"
+  },
+  {
+   "name": "Roll Call",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Roll Call"
+  },
+  {
+   "name": "ProPublica",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^ProPublica"
+  },
+  {
+   "name": "The Nation (Thailand)",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^The Nation \\(Thailand\\)"
+  },
+  {
+   "name": "The Nation (US)",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^The Nation$"
+  },
+  {
+   "name": "Foreign Policy",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Foreign Policy"
+  },
+  {
+   "name": "KMBC",
+   "letter": "B",
+   "type": "Local",
+   "match": "^KMBC"
+  },
+  {
+   "name": "Quartz",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Quartz"
+  },
+  {
+   "name": "WUSF",
+   "letter": "B",
+   "type": "Local",
+   "match": "^WUSF"
+  },
+  {
+   "name": "The Progressive",
+   "letter": "B",
+   "type": "Partisan left",
+   "match": "^The Progressive"
+  },
+  {
+   "name": "World Socialist Web Site",
+   "letter": "C",
+   "type": "Anti establishment left",
+   "match": "^(World Socialist Web Site|WSWS)"
+  },
+  {
+   "name": "The Soufan Center",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^(The )?Soufan"
+  },
+  {
+   "name": "Africa Check",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Africa Check"
+  },
+  {
+   "name": "Lead Stories",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Lead Stories"
+  },
+  {
+   "name": "Tech ARP",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Tech ARP"
+  },
+  {
+   "name": "Middle East Forum",
+   "letter": "C",
+   "type": "Partisan right",
+   "match": "^Middle East Forum"
+  },
+  {
+   "name": "The Bulwark",
+   "letter": "B",
+   "type": "Partisan right",
+   "match": "^The Bulwark"
+  },
+  {
+   "name": "Tehran Times",
+   "letter": "D",
+   "type": "State media",
+   "match": "^Tehran Times"
+  },
+  {
+   "name": "Israel Hayom",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Israel Hayom"
+  },
+  {
+   "name": "France 24",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^France 24"
+  },
+  {
+   "name": "OPB",
+   "letter": "B",
+   "type": "Local",
+   "match": "^OPB"
+  },
+  {
+   "name": "Saudi Gazette",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Saudi Gazette"
+  },
+  {
+   "name": "Atlantic Council",
+   "letter": "B",
+   "type": "Researcher",
+   "match": "^Atlantic Council"
+  },
+  {
+   "name": "World Resources Institute",
+   "letter": "B",
+   "type": "Advocacy group",
+   "match": "^World Resources Institute"
+  },
+  {
+   "name": "Straits Live (AI assisted tracker)",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Straits Live"
+  },
+  {
+   "name": "The Wall Street Journal (quoted)",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Political Wire \\(quoting The Wall Street Journal\\)"
+  },
+  {
+   "name": "Euromaidan Press",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Euromaidan"
+  },
+  {
+   "name": "NBC News (via host)",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^NBC"
+  },
+  {
+   "name": "Khaleej Times",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Khaleej Times"
+  },
+  {
+   "name": "Los Angeles Times",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^(The )?Los Angeles Times"
+  },
+  {
+   "name": "Iran Situation Report (tracker)",
+   "letter": "C",
+   "type": "Researcher",
+   "match": "^Iran Situation Report"
+  },
+  {
+   "name": "Channel 12 (Israel)",
+   "letter": "B",
+   "type": "Legacy",
+   "match": "^Channel 12"
+  },
+  {
+   "name": "The Washington Times",
+   "letter": "B",
+   "type": "Partisan right",
+   "match": "^(The )?Washington Times"
+  },
+  {
+   "name": "Gray DC",
+   "letter": "B",
+   "type": "Local",
+   "match": "^Gray DC"
+  },
+  {
+   "name": "Fruggr",
+   "letter": "C",
+   "type": "Independent",
+   "match": "^Fruggr"
+  },
+  {
+   "name": "Metrópoles",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^Metr[oó]poles"
+  },
+  {
+   "name": "UK government",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^UK government"
+  },
+  {
+   "name": "US Treasury Secretary",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^(Treasury Secretary|Bessent)"
+  },
+  {
+   "name": "UKMTO (UK Maritime Trade Operations)",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^UKMTO"
+  },
+  {
+   "name": "Afghan Taliban government (party to the conflict)",
+   "letter": "C",
+   "type": "Official statement",
+   "match": "^Afghan Taliban"
+  },
+  {
+   "name": "Pakistan government (party to the conflict)",
+   "letter": "C",
+   "type": "Official statement",
+   "match": "^Pakistan's"
+  },
+  {
+   "name": "Ukrainian General Staff (party to the conflict)",
+   "letter": "C",
+   "type": "Official statement",
+   "match": "^Ukraine's General Staff"
+  },
+  {
+   "name": "Common Dreams (host)",
+   "letter": "host",
+   "type": "host",
+   "match": "^Common Dreams \\(host\\)"
+  },
+  {
+   "name": "Yahoo News",
+   "letter": "host",
+   "type": "host",
+   "match": "^Yahoo"
+  },
+  {
+   "name": "US News",
+   "letter": "host",
+   "type": "host",
+   "match": "^US News"
+  },
+  {
+   "name": "Techmeme",
+   "letter": "host",
+   "type": "host",
+   "match": "^Techmeme"
+  },
+  {
+   "name": "Christian Index",
+   "letter": "host",
+   "type": "host",
+   "match": "^Christian Index"
+  },
+  {
+   "name": "ClickOnDetroit",
+   "letter": "host",
+   "type": "host",
+   "match": "^ClickOnDetroit"
+  },
+  {
+   "name": "MS NOW",
+   "letter": "host",
+   "type": "host",
+   "match": "^MS NOW"
+  },
+  {
+   "name": "AOL",
+   "letter": "host",
+   "type": "host",
+   "match": "^AOL"
+  },
+  {
+   "name": "Ground News",
+   "letter": "host",
+   "type": "host",
+   "match": "^Ground News"
+  },
+  {
+   "name": "KhanList",
+   "letter": "host",
+   "type": "host",
+   "match": "^KhanList"
+  },
+  {
+   "name": "Defcon Level",
+   "letter": "host",
+   "type": "host",
+   "match": "^Defcon Level"
+  },
+  {
+   "name": "Investing.com",
+   "letter": "host",
+   "type": "host",
+   "match": "^Investing\\.com"
+  },
+  {
+   "name": "WarHistory.org event logs",
+   "letter": "host",
+   "type": "host",
+   "match": "^WarHistory\\.org"
+  },
+  {
+   "name": "Lovguiden",
+   "letter": "host",
+   "type": "host",
+   "match": "^Lovguiden"
+  },
+  {
+   "name": "Truthout",
+   "letter": "C",
+   "type": "Partisan left",
+   "match": "^Truthout"
+  },
+  {
+   "name": "Kommersant and Vedomosti",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "^(Kommersant|Vedomosti)"
+  },
+  {
+   "name": "Fontanka",
+   "letter": "B",
+   "type": "Independent",
+   "match": "^Fontanka"
+  },
+  {
+   "name": "Arab News",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "Arab News"
+  },
+  {
+   "name": "The New Arab",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "New Arab"
+  },
+  {
+   "name": "Hiiraan Online",
+   "letter": "B",
+   "type": "Foreign press",
+   "match": "Hiiraan"
+  },
+  {
+   "name": "ABC Color (Paraguay)",
+   "letter": "host",
+   "type": "host",
+   "match": "^ABC Color"
+  },
+  {
+   "name": "Political Wire",
+   "letter": "host",
+   "type": "host",
+   "match": "^Political Wire$"
+  },
+  {
+   "name": "BSS (Bangladesh)",
+   "letter": "host",
+   "type": "host",
+   "match": "^BSS"
+  },
+  {
+   "name": "Internazionale",
+   "letter": "host",
+   "type": "host",
+   "match": "^Internazionale"
+  },
+  {
+   "name": "Swissinfo",
+   "letter": "host",
+   "type": "host",
+   "match": "^Swissinfo"
+  },
+  {
+   "name": "Ahram Online (when carrying wire copy)",
+   "letter": "host",
+   "type": "host",
+   "match": "^Ahram Online"
+  },
+  {
+   "name": "CP24",
+   "letter": "host",
+   "type": "host",
+   "match": "^CP24"
+  },
+  {
+   "name": "WSOC",
+   "letter": "host",
+   "type": "host",
+   "match": "^WSOC"
+  },
+  {
+   "name": "ABC7",
+   "letter": "host",
+   "type": "host",
+   "match": "^ABC7"
+  }
+ ]
+}
