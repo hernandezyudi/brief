@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "note": "One reliability letter per outlet, used for every Brief grade. Letters reflect each outlet's track record on the kind of information Brief uses it for. Hosts and aggregators carry no letter; the grade goes to the outlet whose reporting they carry.",
  "hostPattern": "^$",
  "outlets": [
@@ -2351,6 +2351,18 @@
    "letter": "host",
    "type": "host",
    "match": "^ABC7"
+  },
+  {
+   "name": "Federal Register",
+   "letter": "A",
+   "type": "Primary document",
+   "match": "^Federal Register"
+  },
+  {
+   "name": "African Union Commission",
+   "letter": "B",
+   "type": "Official statement",
+   "match": "^African Union Commission"
   }
  ]
 }

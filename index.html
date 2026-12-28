@@ -365,7 +365,7 @@ function viewBrief(b){
   // updates on followed stories
   const ups=arr(b.updates);
   h+=`<section class="panel stack"><h2>Updates on Stories You Are Following</h2>${ups.length?ups.map(u=>{const s=S.stories[u.storyId];return `<div class="item"><div class="row">${u.statusChange?`<span class="chip plain">${esc(u.statusChange)}</span>`:""}${s?chip(s.status==="active"?s.trend:s.status):""}<a class="hl" href="#story-${esc(u.storyId)}">${esc(s?s.title:u.title||u.storyId)}</a></div><p>${pl(u.update)}</p></div>`}).join(""):`<p class="quietnote">${esc(b.updatesNote||"No previously tracked stories to update.")}</p>`}</section>`;
-  h+=discrepPanel(b)+weekPanel(b)+anglesPanel(b)+underRadarPanel(b)+missedPanel(b);
+  h+=specialPanel(b)+discrepPanel(b)+weekPanel(b)+anglesPanel(b)+underRadarPanel(b)+missedPanel(b);
   const SECS_EARLY=true;
   // top stories
   const tops=arr(b.topStories).map(id=>S.stories[id]).filter(Boolean);
@@ -392,6 +392,15 @@ const GL={A:"completely reliable source",B:"usually reliable source",C:"fairly r
 const GN={"1":"confirmed by other sources","2":"probably true","3":"possibly true","4":"doubtful","5":"improbable","6":"truth cannot be judged"};
 function gtag(x){if(!x||!x.grade)return "";const g=String(x.grade);const t=(GL[g[0]]||"")+(GN[g[1]]?", "+GN[g[1]]:"");return ` <abbr class="grade" title="${esc(t)}">[${esc(g)}]</abbr>${x.gradeWas&&x.gradeWas!==g?` <span class="regrade" title="${esc(x.gradeNote||"")}">regraded from ${esc(x.gradeWas)} on Dec 26</span>`:""}`;}
 /* ---------- where sources disagree ---------- */
+function specialPanel(b){const x=b.special;if(!x||typeof x!=="object")return "";
+  const st=v=>{const k=["confirmed","reported","claimed"].includes(v)?v:"claimed";return `<span class="chip st-${k}">${esc(k)}</span>`;};
+  const pos={condemned:"Condemned",supported:"Supported",neutral:"Neutral",concerned:"Concerned"};
+  let h=`<section class="panel stack"><h2>${esc(x.title||"Special Report")}</h2>${x.intro?`<p class="prose">${pl(x.intro)}</p>`:""}`;
+  if(arr(x.keyFacts).length) h+=`<div class="tablewrap"><table><tbody>${arr(x.keyFacts).map(k=>`<tr><td class="small" style="white-space:nowrap"><b>${esc(k.label)}</b></td><td class="small">${pl(k.value)}${k.url||k.source?` <span class="src">${link(k.source||"source",k.url)}</span>`:""}</td></tr>`).join("")}</tbody></table></div>`;
+  if(arr(x.timeline).length) h+=`<p class="eyebrow">Timeline (US Eastern time)</p><div class="tablewrap"><table><thead><tr><th>Time</th><th>What happened</th><th>Status</th><th>Source</th></tr></thead><tbody>${arr(x.timeline).map(t=>`<tr><td class="mono small num" style="white-space:nowrap">${esc(t.time||"")}</td><td class="small">${pl(t.event)}</td><td>${st(t.status)}</td><td class="small">${link(t.source||"source",t.url)}${t.grade?` <span class="src">[${esc(t.grade)}]</span>`:""}</td></tr>`).join("")}</tbody></table></div>`;
+  if(arr(x.reactions).length) h+=`<p class="eyebrow">How governments reacted</p><div class="tablewrap"><table><thead><tr><th>Country</th><th>Position</th><th>What they said</th></tr></thead><tbody>${arr(x.reactions).map(r=>`<tr><td class="small" style="width:28%"><b>${esc(r.country)}</b>${r.who?`<br><span class="src">${esc(r.who)}</span>`:""}</td><td class="small" style="width:12%">${esc(pos[r.position]||r.position||"")}</td><td class="small">${pl(r.what||"")} ${r.url?`<span class="src">${link(r.source||"source",r.url)}</span>`:""}</td></tr>`).join("")}</tbody></table></div>`;
+  if(x.note) h+=`<p class="small muted prose">${pl(x.note)}</p>`;
+  return h+`</section>`;}
 function discrepPanel(b){const d=arr(b.discrepancies);if(!d.length)return "";return `<section class="panel stack"><h2>Where Sources Disagree</h2><p class="small muted prose">Facts that outlets report differently. Brief lays out each version with its grade and says which one the evidence favors, or that it cannot tell yet.</p>${d.map(x=>`<div class="item"><span class="hl">${esc(x.topic)}</span><ul class="plain small">${arr(x.versions).map(v=>`<li><b>${esc(v.says)}</b> <span class="src">${v.source?link(v.source,v.url):""}${gtag(v)}${v.date?" · "+esc(v.date):""}</span></li>`).join("")}</ul>${x.verdict?`<p class="assess prose">What Brief concludes: ${pl(x.verdict)}</p>`:""}${x.why?`<p class="small muted prose">Why the versions differ: ${pl(x.why)}</p>`:""}</div>`).join("")}</section>`;}
 /* ---------- focus mode: one event, everything that bears on it ---------- */
 function fStat(x){const k=["confirmed","reported","claimed"].includes(x)?x:"claimed";return `<span class="chip st-${k}">${esc(k)}</span>`;}
